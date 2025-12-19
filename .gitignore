@@ -1,0 +1,24 @@
+
+(no extension!)
+
+---
+
+
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+myenv/
+venv/
+.env
+
+# Data files (optional – recommended)
+data/raw/
+data/processed/
+
+# OS files
+.DS_Store
